@@ -1,0 +1,24 @@
+
+****************************** ABP/SCLD Decoder ******************************
+* Version 1.2
+* N = 128, M = 32, K = 96, A = 72, shorten = 0, puncture = 0, CRC = 24, R = 96/128, R_net = 72/128
+* Decoding Method: ABP/MSA(20, 15), Deg-2 = 1, Metric Threshold = 41.00
+* Interchange = 1, Use CRC = 20, Use Channel LLR = 0
+* MS Type = 0 (0:MS, 1:NMS, 2:OMS, 3:NMS+OMS), Alpha1 = 1.00, Beta1 = 0.00, Alpha2 = 0.90, Beta2 = 0.00
+* Damping Mode = 0 (0:fixed,1:linear,2:Power-low), fixed = 0.18, start = 0.12, end = 0.04, p = 0.50
+* AWGN, BPSK, Source = 1, Seed = 173, Performance_R023_PAC128-96-20-15-20-fixed-0.18.txt, srand(main)
+******************************************************************************
+Program  starts  at: Fri Dec 11 00:47:32 2026
+
+ Eb/No       NTF     NEF     NUF    FER         SER         BER         IT
+  1.00       1700    104     37    6.118e-02   0.000e+00   3.041e-02   28.349
+  1.50       6200    102     39    1.645e-02   0.000e+00   8.278e-03   12.250
+  2.00      40600    100     35    2.463e-03   0.000e+00   1.229e-03   6.003
+  2.50     249200    100     28    4.013e-04   0.000e+00   2.016e-04   3.922
+  3.00    2844900    100     22    3.515e-05   0.000e+00   1.759e-05   3.007
+  3.50   41091100    100     13    2.434e-06   0.000e+00   1.227e-06   2.505
+
+Program  ends    at: Fri Dec 11 01:10:59 2026
+Termination reason: Normal completion
+Total running time: 0 hours 23 minutes 27 seconds
+******************************************************************************
