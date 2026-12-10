@@ -61,7 +61,7 @@ OMS Beta:           $($Row.Beta)
 NMS Alpha2:         $($Row.Alpha2)
 OMS Beta2:          $($Row.Beta2)
 
-Convergence Epsilon:$($Row.ConvEpsilon)
+Convergence Epsilon: $($Row.ConvEpsilon)
 Convergence Window: $($Row.ConvWindow)
 
 Damping Mode:       $($Row.DampMode)
