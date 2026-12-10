@@ -266,6 +266,18 @@ def main():
         "--usecrc-values", type=int, nargs="+", default=[12, 16, 20],
         help="UseCRC (译码中使用的 CRC 长度) 值列表。默认: 12 16 20"
     )
+    parser.add_argument(
+        "--start-snr", type=float, default=BASE["StartSNR"],
+        help="起始 SNR (dB)。默认: %(default)s"
+    )
+    parser.add_argument(
+        "--end-snr", type=float, default=BASE["EndSNR"],
+        help="结束 SNR (dB)，含该点。默认: %(default)s"
+    )
+    parser.add_argument(
+        "--step-snr", type=float, default=BASE["StepSNR"],
+        help="SNR 步进 (dB)。默认: %(default)s"
+    )
 
     # ---- 输出 ----
     parser.add_argument(
@@ -274,6 +286,11 @@ def main():
     )
 
     args = parser.parse_args()
+
+    # SNR 范围覆盖 BASE 默认值
+    BASE["StartSNR"] = args.start_snr
+    BASE["EndSNR"] = args.end_snr
+    BASE["StepSNR"] = args.step_snr
 
     # ---- 构建阻尼扫描值列表 ----
     damp_mode = args.damp_mode
@@ -334,6 +351,7 @@ def main():
         f.write(f"# N1: {args.n1_values}\n")
         f.write(f"# N2: {args.n2_values}\n")
         f.write(f"# UseCRC: {args.usecrc_values}\n")
+        f.write(f"# SNR: {args.start_snr} ~ {args.end_snr} dB, step {args.step_snr}\n")
         f.write(f"# 总配置数: {len(rows)}\n")
         writer = csv.DictWriter(f, fieldnames=FIELDNAMES)
         writer.writeheader()
