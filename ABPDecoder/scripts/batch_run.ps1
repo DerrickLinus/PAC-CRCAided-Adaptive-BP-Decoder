@@ -56,10 +56,8 @@ SCLD ListSize:      $($Row.ListSize)
 PAC	SystemCode:     $($Row.SystemCode)
 
 MS Type:            $($Row.ms_type)
-NMS Alpha:          $($Row.Alpha)
-OMS Beta:           $($Row.Beta)
-NMS Alpha2:         $($Row.Alpha2)
-OMS Beta2:          $($Row.Beta2)
+MS Alpha:           $($Row.Alpha)
+MS Beta:            $($Row.Beta)
 
 Convergence Epsilon: $($Row.ConvEpsilon)
 Convergence Window: $($Row.ConvWindow)
